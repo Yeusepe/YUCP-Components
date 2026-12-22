@@ -1,10 +1,10 @@
 {
   "name": "com.yucp.ui",
   "displayName": "YUCP UI",
-  "version": "0.1.1",
+  "version": "0.1.2",
   "unity": "2022.3",
   "changelogUrl": "https://vpm.yucp.club/CHANGELOG.md",
-  "description": "The YUCP design system: tokens, stylesheets and the inspector and window builder shared by every YUCP package. See DESIGN.md.",
+  "description": "Shared editor interface for YUCP packages: inspectors, window controls, styles, and a material picker. Installed automatically with Components and DevTools.",
   "author": {
     "name": "YUCP Club",
     "url": "http://vpm.yucp.club/"

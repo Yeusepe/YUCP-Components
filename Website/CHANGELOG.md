@@ -1,5 +1,10 @@
 # Changelog
 
+## [2026-12-22]
+
+### com.yucp.ui 0.1.2
+- Clearer package description. No code changes.
+
 ## [2026-10-23]
 
 ### com.yucp.components 0.3.46
